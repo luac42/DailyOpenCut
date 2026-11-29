@@ -69,7 +69,7 @@
 			.cut video { width: 100%; border-radius: 8px; background: #111; }
 			.cut h2 { margin: 0; font-size: 1.45rem; }
 			.cut p { margin: 0.35rem 0 0; }
-			.signin-card { padding: 1.1rem 1.15rem 1.2rem; }
+			.signin-card { width: min(100%, 22rem); padding: 0 0 1.2rem; margin: 0; }
 			.card {
 				width: min(100%, 22rem);
 				display: flex;
@@ -104,6 +104,7 @@
 			.app { height: 100dvh; display: flex; flex-direction: column; padding: 0.75rem 0.9rem 4.2rem; gap: 0.75rem; }
 			.top { display: flex; justify-content: space-between; align-items: flex-end; }
 			.who { margin: 0; color: var(--muted); }
+			.who-row { display: flex; align-items: center; gap: 0.6rem; }
 			.workspace { min-height: 0; flex: 1; display: grid; grid-template-columns: minmax(0, 1fr) 22rem; gap: 0.9rem; }
 			.stage-col, .chat { min-height: 0; display: flex; flex-direction: column; gap: 0.6rem; }
 			.frame-wrap { min-height: 0; flex: 1; display: grid; place-items: center; }
@@ -238,39 +239,85 @@
 		</style>
 	</head>
 	<body>
-		<section id="gate" class="home">
+		<main id="gallery" class="home">
 			<header class="home-head">
 				<div>
 					<p class="eyebrow">OpenCut</p>
 					<h1>Daily 10s cuts</h1>
-					<p id="lede" class="lede">Ten-second reference edits. Play one, then sign in to cut your own.</p>
+					<p id="lede" class="lede">Ten-second reference edits. Each cut names the theme preset and version a pipeline applied.</p>
 				</div>
-				<button id="open-signin" class="primary" type="button">Sign in</button>
+				<button id="open-editor" class="ghost" type="button">Sign in</button>
 			</header>
-			<div id="public-cuts" class="cut-list"></div>
-		</section>
-
-		<dialog id="signin-dialog">
-			<form id="signin" class="card signin-card">
-				<div>
-					<p class="eyebrow">OpenCut</p>
-					<h2 class="serif" style="margin:0.1rem 0 0;font-size:2rem">Sign in</h2>
-				</div>
+			<form id="signin" class="card signin-card" hidden>
 				<label>
 					Username
 					<input id="username" name="username" autocomplete="username" required />
 				</label>
-				<label>
-					Password
-					<input id="password" name="password" type="password" autocomplete="current-password" required />
-				</label>
 				<p id="signin-error" class="error" role="alert"></p>
 				<div style="display:flex; gap:0.5rem">
-					<button class="primary" type="submit">Sign in</button>
+					<button class="primary" type="submit">Open editor</button>
 					<button id="close-signin" class="ghost" type="button">Close</button>
 				</div>
 			</form>
-		</dialog>
+			<div id="public-cuts" class="cut-list">
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-21-quiet-press/poster.jpg" src="daily/cuts/2026-11-21-quiet-press/preview.mp4" aria-label="Minimalistic homie"></video>
+				<div>
+					<h2 class="serif">Minimalistic homie</h2>
+					<p>A hand lifts a French press and pours coffee into a red mug on a kitchen counter.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-21-fog-hold/poster.jpg" src="daily/cuts/2026-11-21-fog-hold/preview.mp4" aria-label="Cinematic bars"></video>
+				<div>
+					<h2 class="serif">Cinematic bars</h2>
+					<p>A drone drifts over morning fog above the village of Vetla, with houses and fields showing through the trees.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-24-pale-rose/poster.jpg" src="daily/cuts/2026-11-24-pale-rose/preview.mp4" aria-label="Indie fashion cute"></video>
+				<div>
+					<h2 class="serif">Indie fashion cute</h2>
+					<p>A macro lens rests on a yellow rose, and the bloom fills the frame.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-25-multi-ball/poster.jpg" src="daily/cuts/2026-11-25-multi-ball/preview.mp4" aria-label="Playful gamer"></video>
+				<div>
+					<h2 class="serif">Playful gamer</h2>
+					<p>Balls run a Wildwasser pinball playfield while the inserts stay lit.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-26-six-step/poster.jpg" src="daily/cuts/2026-11-26-six-step/preview.mp4" aria-label="Gen Z ADHD"></video>
+				<div>
+					<h2 class="serif">Gen Z ADHD</h2>
+					<p>A dancer runs the six-step on a studio floor, seen through a fisheye.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-27-gel-ink/poster.jpg" src="daily/cuts/2026-11-27-gel-ink/preview.mp4" aria-label="OpenCut editorial"></video>
+				<div>
+					<h2 class="serif">OpenCut editorial</h2>
+					<p>A hand draws a short line with a gel pen on a pink index card.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-28-dusk-swell/poster.jpg" src="daily/cuts/2026-11-28-dusk-swell/preview.mp4" aria-label="Cinematic bars"></video>
+				<div>
+					<h2 class="serif">Cinematic bars</h2>
+					<p>A pink sun sits over the sea while swells roll through the last light.</p>
+				</div>
+			</article>
+			<article class="cut">
+				<video controls playsinline preload="metadata" poster="daily/cuts/2026-11-29-still-flame/poster.jpg" src="daily/cuts/2026-11-29-still-flame/preview.mp4" aria-label="Minimalistic homie"></video>
+				<div>
+					<h2 class="serif">Minimalistic homie</h2>
+					<p>A lighter meets a tea light, and the small flame holds on the table.</p>
+				</div>
+			</article>
+			</div>
+		</main>
 
 		<div id="studio" class="app" hidden>
 			<header class="top">
@@ -278,7 +325,10 @@
 					<p class="eyebrow">OpenCut</p>
 					<h1>Edit</h1>
 				</div>
-				<p id="who" class="who"></p>
+				<div class="who-row">
+					<p id="who" class="who"></p>
+					<button id="back-to-cuts" class="ghost" type="button">Daily cuts</button>
+				</div>
 			</header>
 			<div class="workspace">
 				<div class="stage-col">
@@ -351,7 +401,7 @@
 
 		<script src="poe-key.js"></script>
 		<script>
-			const ACCOUNT = { username: "khkwong", password: "1128" }
+			const USERNAME = "khkwong"
 			const SESSION = "opencut-session"
 			const KEY_STORE = "opencut-poe-key"
 			const MODEL = "Claude-Sonnet-4.6"
@@ -392,7 +442,7 @@
 				messages: [],
 			}
 
-			const gate = document.getElementById("gate")
+			const gallery = document.getElementById("gallery")
 			const studio = document.getElementById("studio")
 			const help = document.getElementById("help")
 			const menu = document.getElementById("menu")
@@ -405,50 +455,87 @@
 			const promptEl = document.getElementById("prompt")
 			const sendBtn = document.getElementById("send")
 
-			function signedIn() {
-				return localStorage.getItem(SESSION) === ACCOUNT.username
+			function readSession() {
+				try {
+					return localStorage.getItem(SESSION) === USERNAME
+				} catch (error) {
+					return false
+				}
 			}
 
-			function showStudio() {
-				const signinDialog = document.getElementById("signin-dialog")
-				if (signinDialog.open) signinDialog.close()
-				gate.hidden = false
+			function writeSession(username) {
+				try {
+					localStorage.setItem(SESSION, username)
+				} catch (error) {
+					console.error(error)
+				}
+			}
+
+			function clearSession() {
+				try {
+					localStorage.removeItem(SESSION)
+				} catch (error) {
+					console.error(error)
+				}
+			}
+
+			function showEditor() {
+				gallery.hidden = false
 				studio.hidden = false
 				help.hidden = false
-				document.getElementById("open-signin").hidden = true
-				document.getElementById("who").textContent = ACCOUNT.username
+				document.getElementById("signin").hidden = true
+				const opener = document.getElementById("open-editor")
+				opener.hidden = false
+				opener.textContent = "Editor"
+				document.getElementById("who").textContent = USERNAME
+				studio.scrollIntoView({ block: "nearest" })
 			}
 
-			function showGate() {
+			function showGallery() {
 				studio.hidden = true
 				help.hidden = true
 				menu.hidden = true
 				help.setAttribute("aria-expanded", "false")
-				gate.hidden = false
-				document.getElementById("open-signin").hidden = false
-				if (!document.querySelector("#public-cuts article")) showPublicCuts()
+				gallery.hidden = false
+				document.getElementById("signin").hidden = true
+				const opener = document.getElementById("open-editor")
+				opener.hidden = false
+				opener.textContent = readSession() ? "Editor" : "Sign in"
+			}
+
+			function landOnGallery() {
+				showGallery()
+				const pastGallery = gallery.offsetTop + gallery.offsetHeight - window.innerHeight
+				if (window.scrollY > Math.max(0, pastGallery)) window.scrollTo(0, 0)
 			}
 
 			document.getElementById("signin").addEventListener("submit", (event) => {
 				event.preventDefault()
 				const username = document.getElementById("username").value.trim()
-				const password = document.getElementById("password").value
 				const error = document.getElementById("signin-error")
-				if (username !== ACCOUNT.username || password !== ACCOUNT.password) {
+				if (username !== USERNAME) {
 					error.textContent = "That sign-in is not the one for this studio."
 					return
 				}
 				error.textContent = ""
-				localStorage.setItem(SESSION, username)
-				showStudio()
+				writeSession(username)
+				showEditor()
 			})
 
-			document.getElementById("open-signin").addEventListener("click", () => {
+			document.getElementById("open-editor").addEventListener("click", () => {
 				document.getElementById("signin-error").textContent = ""
-				document.getElementById("signin-dialog").showModal()
+				if (readSession()) {
+					showEditor()
+					return
+				}
+				document.getElementById("signin").hidden = false
 			})
 			document.getElementById("close-signin").addEventListener("click", () => {
-				document.getElementById("signin-dialog").close()
+				document.getElementById("signin").hidden = true
+			})
+			document.getElementById("back-to-cuts").addEventListener("click", () => {
+				gallery.hidden = false
+				gallery.scrollIntoView({ block: "start" })
 			})
 
 			function poeKey() {
@@ -474,10 +561,11 @@
 				if (action === "examples") openExamples()
 				if (action === "key") openKey()
 				if (action === "out") {
-					localStorage.removeItem(SESSION)
+					clearSession()
 					preview.pause()
 					state.playing = false
-					showGate()
+					showGallery()
+					gallery.scrollIntoView({ block: "start" })
 				}
 			})
 
@@ -557,7 +645,6 @@
 			async function showPublicCuts() {
 				if (publicCutsLoading) return publicCutsLoading
 				const list = document.getElementById("public-cuts")
-				list.replaceChildren(el("p", "muted", "Loading the daily cuts…"))
 				publicCutsLoading = renderPublicCuts(list)
 				return publicCutsLoading
 			}
@@ -973,8 +1060,7 @@
 			})
 
 			showPublicCuts()
-			if (signedIn()) showStudio()
-			else showGate()
+			landOnGallery()
 		</script>
 	</body>
 </html>
