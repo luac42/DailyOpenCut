@@ -268,6 +268,7 @@ function buildVideoFilter({ preset, cut, sourceUsed, sourceSize }) {
 		filters.push(`fade=t=out:st=${outStart}:d=${fadeOut.seconds}:color=white`);
 	}
 
+	filters.push("setsar=1");
 	filters.push("format=yuv420p");
 	return filters.join(",");
 }

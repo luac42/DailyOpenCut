@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-29-still-flame",
+  "date": "2026-11-29",
+  "title": "Still flame",
+  "presetId": "minimalistic-homie",
+  "inSeconds": 2,
+  "durationSeconds": 10,
+  "lines": ["still flame", "on the table"],
+  "footage": {
+    "mediaId": "commons-lighting-and-blowing-of-a-candle",
+    "title": "028 Lighting and blowing of a candle (normal speed) Video by Giles Laurent",
+    "creator": "Giles Laurent",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:028_Lighting_and_blowing_of_a_candle_(normal_speed)_Video_by_Giles_Laurent.webm",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/028_Lighting_and_blowing_of_a_candle_%28normal_speed%29_Video_by_Giles_Laurent.webm",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+  }
+}

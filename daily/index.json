@@ -148,6 +148,27 @@
         "preview": "daily/cuts/2026-11-28-dusk-swell/preview.mp4",
         "preset": "presets/themes/cinematic-bars.jsonc"
       }
+    },
+    {
+      "id": "2026-11-29-still-flame",
+      "date": "2026-11-29",
+      "theme": "Minimalistic homie",
+      "presetId": "minimalistic-homie",
+      "presetVersion": "1.1.0",
+      "shows": "A lighter meets a tea light, and the small flame holds on the table.",
+      "footage": {
+        "title": "028 Lighting and blowing of a candle (normal speed) Video by Giles Laurent",
+        "creator": "Giles Laurent",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:028_Lighting_and_blowing_of_a_candle_(normal_speed)_Video_by_Giles_Laurent.webm",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/028_Lighting_and_blowing_of_a_candle_%28normal_speed%29_Video_by_Giles_Laurent.webm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      },
+      "paths": {
+        "project": "daily/cuts/2026-11-29-still-flame/project.json",
+        "preview": "daily/cuts/2026-11-29-still-flame/preview.mp4",
+        "preset": "presets/themes/minimalistic-homie.jsonc"
+      }
     }
   ]
 }
