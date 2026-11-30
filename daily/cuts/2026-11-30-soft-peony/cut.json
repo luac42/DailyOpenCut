@@ -1,0 +1,18 @@
+{
+  "id": "2026-11-30-soft-peony",
+  "date": "2026-11-30",
+  "title": "Soft peony",
+  "presetId": "indie-fashion-cute",
+  "inSeconds": 2,
+  "durationSeconds": 10,
+  "lines": ["soft peony", "first open"],
+  "footage": {
+    "mediaId": "commons-peony-flower-blooming",
+    "title": "Time lapse of Peony flower blooming",
+    "creator": "Zuzka Slaninková",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Time_lapse_of_Peony_flower_blooming.webm",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Time_lapse_of_Peony_flower_blooming.webm",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+  }
+}

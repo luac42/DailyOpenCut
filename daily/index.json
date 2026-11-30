@@ -169,6 +169,27 @@
         "preview": "daily/cuts/2026-11-29-still-flame/preview.mp4",
         "preset": "presets/themes/minimalistic-homie.jsonc"
       }
+    },
+    {
+      "id": "2026-11-30-soft-peony",
+      "date": "2026-11-30",
+      "theme": "Indie fashion cute",
+      "presetId": "indie-fashion-cute",
+      "presetVersion": "1.1.0",
+      "shows": "A pink peony opens from a dewy bud, and the inner petals show.",
+      "footage": {
+        "title": "Time lapse of Peony flower blooming",
+        "creator": "Zuzka Slaninková",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Time_lapse_of_Peony_flower_blooming.webm",
+        "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Time_lapse_of_Peony_flower_blooming.webm",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0"
+      },
+      "paths": {
+        "project": "daily/cuts/2026-11-30-soft-peony/project.json",
+        "preview": "daily/cuts/2026-11-30-soft-peony/preview.mp4",
+        "preset": "presets/themes/indie-fashion-cute.jsonc"
+      }
     }
   ]
 }
