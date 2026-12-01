@@ -1,0 +1,18 @@
+{
+  "id": "2026-12-01-speed-cube",
+  "date": "2026-12-01",
+  "title": "Speed cube",
+  "presetId": "playful-gamer",
+  "inSeconds": 6,
+  "durationSeconds": 10,
+  "lines": ["speed cube", "still turning"],
+  "footage": {
+    "mediaId": "commons-speedcuber-solving-a-3x3",
+    "title": "Speedcuber solving a 3x3",
+    "creator": "Kutay",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Speedcuber_solving_a_3x3.webm",
+    "fileUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Speedcuber_solving_a_3x3.webm",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+  }
+}

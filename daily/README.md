@@ -15,6 +15,7 @@ Each row is one cut: the theme, the date, what it shows, the footage and its lic
 | 2026-11-28 | Cinematic bars | [cinematic-bars@1.1.0](../presets/themes/cinematic-bars.jsonc) | A pink sun sits over the sea while swells roll through the last light. | [Ocean surface waves 08](https://commons.wikimedia.org/wiki/File:Ocean_surface_waves_08.ogv) by Mostafameraji | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | 2026-11-29 | Minimalistic homie | [minimalistic-homie@1.1.0](../presets/themes/minimalistic-homie.jsonc) | A lighter meets a tea light, and the small flame holds on the table. | [028 Lighting and blowing of a candle (normal speed) Video by Giles Laurent](<https://commons.wikimedia.org/wiki/File:028_Lighting_and_blowing_of_a_candle_(normal_speed)_Video_by_Giles_Laurent.webm>) by Giles Laurent | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) |
 | 2026-11-30 | Indie fashion cute | [indie-fashion-cute@1.1.0](../presets/themes/indie-fashion-cute.jsonc) | A pink peony opens from a dewy bud, and the inner petals show. | [Time lapse of Peony flower blooming](https://commons.wikimedia.org/wiki/File:Time_lapse_of_Peony_flower_blooming.webm) by Zuzka Slaninková | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) |
+| 2026-12-01 | Playful gamer | [playful-gamer@1.1.0](../presets/themes/playful-gamer.jsonc) | Hands turn a 3x3 on a space mat while the layers keep moving. | [Speedcuber solving a 3x3](https://commons.wikimedia.org/wiki/File:Speedcuber_solving_a_3x3.webm) by Kutay | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
 
 ## 2026-11-21 — Quiet press
 
@@ -187,4 +188,23 @@ node presets/render-preview.mjs daily/cuts/2026-11-30-soft-peony
 
 The preview draws Liberation Serif where the editor would draw Playfair Display. The project still names Playfair Display.
 
-Theme knobs live in [presets/](../presets/README.md). The repository code is MIT. The quiet-press picture and sound stay under CC BY-SA 3.0. The fog-hold picture is CC0 1.0. The pale-rose picture and sound stay under CC BY 4.0. The multi-ball picture and sound stay under CC BY-SA 4.0. The six-step picture stays under CC BY 3.0. The gel-ink picture and sound stay under CC BY-SA 4.0. The dusk-swell picture is CC0 1.0. The still-flame picture and sound stay under CC BY-SA 4.0. The soft-peony picture stays under CC BY 3.0.
+## 2026-12-01 — Speed cube
+
+Hands turn a 3x3 on a space mat while the layers keep moving.
+
+The picture is 10 seconds starting at 6s, played at 1.05x and 60 fps, so the source used is 10.5 seconds. Preset `playful-gamer` at version `1.1.0`. The 4:3 picture is covered in the 9:16 frame, so the cube and hands fill the window and the acid chip sits high on the shirt, clear of the turning. The source audio is the room, kept at the preset volume.
+
+- Preview: [preview.mp4](cuts/2026-12-01-speed-cube/preview.mp4) (derivative, CC BY 4.0)
+- Project: [project.json](cuts/2026-12-01-speed-cube/project.json)
+- Source file: <https://upload.wikimedia.org/wikipedia/commons/8/82/Speedcuber_solving_a_3x3.webm>
+- License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0)
+
+Re-render from the preset:
+
+```sh
+node presets/render-preview.mjs daily/cuts/2026-12-01-speed-cube
+```
+
+The title is Inter, the same face the preview draws.
+
+Theme knobs live in [presets/](../presets/README.md). The repository code is MIT. The quiet-press picture and sound stay under CC BY-SA 3.0. The fog-hold picture is CC0 1.0. The pale-rose picture and sound stay under CC BY 4.0. The multi-ball picture and sound stay under CC BY-SA 4.0. The six-step picture stays under CC BY 3.0. The gel-ink picture and sound stay under CC BY-SA 4.0. The dusk-swell picture is CC0 1.0. The still-flame picture and sound stay under CC BY-SA 4.0. The soft-peony picture stays under CC BY 3.0. The speed-cube picture and sound stay under CC BY 4.0.

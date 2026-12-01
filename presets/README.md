@@ -13,6 +13,7 @@ node presets/render-preview.mjs daily/cuts/2026-11-27-gel-ink
 node presets/render-preview.mjs daily/cuts/2026-11-28-dusk-swell
 node presets/render-preview.mjs daily/cuts/2026-11-29-still-flame
 node presets/render-preview.mjs daily/cuts/2026-11-30-soft-peony
+node presets/render-preview.mjs daily/cuts/2026-12-01-speed-cube
 ```
 
 ## How a preset lands in a project
